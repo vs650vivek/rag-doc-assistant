@@ -1,0 +1,16 @@
+{"question": "How do I make an Airflow task safe to re-run for the same interval?", "expected_source": "airflow_best_practices.md"}
+{"question": "Should I pass DataFrames between tasks using XCom?", "expected_source": "airflow_best_practices.md"}
+{"question": "Why is my scheduler slow when DAG files make API calls at import time?", "expected_source": "airflow_best_practices.md"}
+{"question": "What does catchup=False do?", "expected_source": "airflow_best_practices.md"}
+{"question": "How can I reduce Snowflake compute costs?", "expected_source": "snowflake_cost_optimization.md"}
+{"question": "What auto suspend value should an ETL warehouse use?", "expected_source": "snowflake_cost_optimization.md"}
+{"question": "How do resource monitors prevent surprise bills?", "expected_source": "snowflake_cost_optimization.md"}
+{"question": "Why use transient tables for staging data?", "expected_source": "snowflake_cost_optimization.md"}
+{"question": "What are the dimensions of data quality?", "expected_source": "data_quality_playbook.md"}
+{"question": "How do I deduplicate a large table efficiently with fuzzy matching?", "expected_source": "data_quality_playbook.md"}
+{"question": "How should records be scored for quality?", "expected_source": "data_quality_playbook.md"}
+{"question": "What bounce rate is acceptable for outbound email campaigns?", "expected_source": "email_deliverability.md"}
+{"question": "What is a catch-all domain?", "expected_source": "email_deliverability.md"}
+{"question": "Should I send cold emails to info@ addresses?", "expected_source": "email_deliverability.md"}
+{"question": "Which DNS records authenticate a sending domain?", "expected_source": "email_deliverability.md"}
+{"question": "How do I warm up a new email domain?", "expected_source": "email_deliverability.md"}
